@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — La Tour d'Auvergne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<!-- Nav -->
+<nav>
+  <a href="index.html" class="nav-logo">Galerie <em>La Tour d'Auvergne</em></a>
+  <div class="nav-links">
+    <a href="galerie.html">Expositions</a>
+    <a href="artistes.html">Artistes</a>
+    <a href="a-propos.html">La Galerie</a>
+    <a href="a-propos.html#actualites">Presse</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-lang">FR · EN</div>
+</nav>
+
+<!-- Page Header -->
+<div class="page-header">
+  <div class="section-inner">
+    <div class="section-eyebrow">Nous rencontrer</div>
+    <div class="section-title">Contact</div>
+  </div>
+</div>
+
+<section style="padding:60px 0 80px;">
+  <div class="section-inner">
+    <div class="contact-grid">
+
+      <!-- Infos -->
+      <div>
+        <div class="section-eyebrow" style="color:var(--gold)">Informations pratiques</div>
+
+        <div class="contact-info" style="margin-top:32px;">
+          <div class="item">
+            <div class="label">Adresse</div>
+            <div class="value">14 rue de Castiglione<br>75001 Paris<br><small>Métro Tuileries (ligne 1) · Concorde (lignes 1, 8, 12)</small></div>
+          </div>
+          <div class="item">
+            <div class="label">Horaires d’ouverture</div>
+            <div class="value">Mardi – Samedi · 11h – 19h<br><small>Et sur rendez-vous en dehors des horaires habituels</small></div>
+          </div>
+          <div class="item">
+            <div class="label">Téléphone &amp; Email</div>
+            <div class="value">+33 (0)1 42 60 18 42<br><small>contact@galerielatour.com</small></div>
+          </div>
+        </div>
+
+        <div style="margin-top:40px;font-size:12px;color:#666;line-height:1.7;">
+          Pour les demandes de visites privées, les acquisitions ou les projets de partenariat, nous vous invitons à utiliser le formulaire ci-contre ou à nous appeler directement.
+        </div>
+      </div>
+
+      <!-- Formulaire -->
+      <div>
+        <div id="form-wrapper">
+          <form id="contact-form" class="contact-form">
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+            </div>
+
+            <div>
+              <label for="telephone">Téléphone (optionnel)</label>
+              <input type="tel" id="telephone" name="telephone">
+            </div>
+
+            <div>
+              <label for="objet">Objet de votre demande</label>
+              <select id="objet" name="objet" required>
+                <option value="">— Sélectionnez —</option>
+                <option value="Visite privée">Demande de visite privée</option>
+                <option value="Acquisition">Information sur une œuvre / acquisition</option>
+                <option value="Presse">Presse &amp; Partenariats</option>
+                <option value="Autre">Autre demande</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="Votre message..."></textarea>
+            </div>
+
+            <button type="submit">Envoyer votre message</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter (même style que l’accueil) -->
+<div style="background:var(--cream);padding:48px 0;">
+  <div class="section-inner" style="max-width:620px;text-align:center;">
+    <div style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;font-weight:500">Restez informé</div>
+    <div style="font-family:'Cormorant Garamond',serif;font-size:22px;margin-bottom:20px;">Recevez nos invitations et l’actualité de la galerie</div>
+    <div style="display:flex;gap:8px;max-width:420px;margin:0 auto;">
+      <input type="email" placeholder="votre@email.com" style="flex:1;background:#fff;border:1px solid #d4cfc4;padding:10px 14px;font-size:13px;">
+      <button style="background:var(--dark);color:#fff;padding:0 26px;font-size:11px;letter-spacing:2px;text-transform:uppercase;border:none;cursor:pointer;">S’inscrire</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  © 2026 Galerie La Tour d’Auvergne · <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a> · Design : Studio Hauss, Paris
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

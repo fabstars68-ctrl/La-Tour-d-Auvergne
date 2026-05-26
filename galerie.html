@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie — La Tour d'Auvergne</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<!-- Nav -->
+<nav>
+  <a href="index.html" class="nav-logo">Galerie <em>La Tour d'Auvergne</em></a>
+  <div class="nav-links">
+    <a href="galerie.html">Expositions</a>
+    <a href="artistes.html">Artistes</a>
+    <a href="a-propos.html">La Galerie</a>
+    <a href="a-propos.html#actualites">Presse</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-lang">FR · EN</div>
+</nav>
+
+<!-- Page Header -->
+<div class="page-header">
+  <div class="section-inner">
+    <div class="section-eyebrow">La Collection</div>
+    <div class="section-title">Œuvres <em>de la galerie</em></div>
+    <p style="max-width:560px;margin:0 auto;color:rgba(255,255,255,.6);font-size:13px;">
+      Une sélection d’œuvres issues de notre collection permanente et des expositions en cours.
+    </p>
+  </div>
+</div>
+
+<section style="padding-top:48px;padding-bottom:80px;">
+  <div class="section-inner">
+
+    <!-- Filtres -->
+    <div class="filter-bar">
+      <button class="filter-chip reset" data-filter-type="reset">Tout afficher</button>
+
+      <!-- Artistes -->
+      <button class="filter-chip" data-filter-type="artist" data-value="Arturo Vega Morales">Arturo Vega Morales</button>
+      <button class="filter-chip" data-filter-type="artist" data-value="Elena Voss">Elena Voss</button>
+      <button class="filter-chip" data-filter-type="artist" data-value="Marc Legrand">Marc Legrand</button>
+      <button class="filter-chip" data-filter-type="artist" data-value="Claire Moreau">Claire Moreau</button>
+      <button class="filter-chip" data-filter-type="artist" data-value="Thomas Rivière">Thomas Rivière</button>
+      <button class="filter-chip" data-filter-type="artist" data-value="Sofia Patel">Sofia Patel</button>
+      <button class="filter-chip" data-filter-type="artist" data-value="Collectif Mémoires d'Atelier">Mémoires d’Atelier</button>
+
+      <!-- Techniques -->
+      <button class="filter-chip" data-filter-type="technique" data-value="Huile sur toile">Huile sur toile</button>
+      <button class="filter-chip" data-filter-type="technique" data-value="Acrylique">Acrylique</button>
+      <button class="filter-chip" data-filter-type="technique" data-value="Encre">Encre &amp; Graphite</button>
+      <button class="filter-chip" data-filter-type="technique" data-value="Bronze">Sculpture</button>
+      <button class="filter-chip" data-filter-type="technique" data-value="Photographie">Photographie</button>
+    </div>
+
+    <!-- Grille des œuvres -->
+    <div class="artwork-grid">
+
+      <!-- 1 -->
+      <div class="artwork-card"
+           data-artist="Arturo Vega Morales"
+           data-technique="Huile sur toile"
+           data-year="2025"
+           data-dimensions="162 × 130 cm"
+           data-description="Huile sur toile. Série Corps & Lumière. Lumière rasante sur un corps en mouvement, dialogue entre matière et absence.">
+        <div class="img-wrap">
+          <img src="images/expo-corps-et-lumiere.webp" alt="Corps et Lumière, Arturo Vega Morales">
+        </div>
+        <div class="meta">
+          <div class="title">Corps et Lumière I</div>
+          <div class="artist">Arturo Vega Morales</div>
+          <div class="details">Huile sur toile • 2025 • 162 × 130 cm</div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="artwork-card"
+           data-artist="Collectif Mémoires d'Atelier"
+           data-technique="Technique mixte"
+           data-year="2024"
+           data-dimensions="120 × 180 cm"
+           data-description="Œuvre collective. Superposition de dessins, empreintes et fragments d’archives d’ateliers.">
+        <div class="img-wrap">
+          <img src="images/expo-memoire-d-atelier.webp" alt="Mémoires d’Atelier, Collectif">
+        </div>
+        <div class="meta">
+          <div class="title">Archive sensible n°4</div>
+          <div class="artist">Collectif Mémoires d’Atelier</div>
+          <div class="details">Technique mixte • 2024 • 120 × 180 cm</div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="artwork-card"
+           data-artist="Thomas Rivière"
+           data-technique="Acrylique sur bois"
+           data-year="2023"
+           data-dimensions="95 × 75 cm"
+           data-description="Acrylique sur bois. Géométries silencieuses, ombre portée et matière épaisse.">
+        <div class="img-wrap">
+          <img src="images/expo-structures-silencieuses.webp" alt="Structures silencieuses, Thomas Rivière">
+        </div>
+        <div class="meta">
+          <div class="title">Structure silencieuse #7</div>
+          <div class="artist">Thomas Rivière</div>
+          <div class="details">Acrylique sur bois • 2023 • 95 × 75 cm</div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="artwork-card"
+           data-artist="Elena Voss"
+           data-technique="Encre et graphite"
+           data-year="2025"
+           data-dimensions="76 × 56 cm"
+           data-description="Encre de Chine et graphite sur papier Arches. Tracé minimal et respiration du trait.">
+        <div class="img-wrap">
+          <div class="no-img">Dessin</div>
+        </div>
+        <div class="meta">
+          <div class="title">Ligne de fuite</div>
+          <div class="artist">Elena Voss</div>
+          <div class="details">Encre &amp; graphite • 2025 • 76 × 56 cm</div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="artwork-card"
+           data-artist="Marc Legrand"
+           data-technique="Huile sur toile"
+           data-year="2024"
+           data-dimensions="150 × 120 cm"
+           data-description="Huile sur toile. Figure de dos dans un intérieur parisien, lumière du soir.">
+        <div class="img-wrap">
+          <div class="no-img">Peinture</div>
+        </div>
+        <div class="meta">
+          <div class="title">Le Soir bleu</div>
+          <div class="artist">Marc Legrand</div>
+          <div class="details">Huile sur toile • 2024 • 150 × 120 cm</div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="artwork-card"
+           data-artist="Claire Moreau"
+           data-technique="Photographie argentique"
+           data-year="2023"
+           data-dimensions="80 × 60 cm (épreuve unique)"
+           data-description="Épreuve argentique sur papier baryté. Intérieur d’atelier, lumière rasante.">
+        <div class="img-wrap">
+          <div class="no-img">Photographie</div>
+        </div>
+        <div class="meta">
+          <div class="title">Atelier, 14h17</div>
+          <div class="artist">Claire Moreau</div>
+          <div class="details">Photographie argentique • 2023 • 80 × 60 cm</div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="artwork-card"
+           data-artist="Sofia Patel"
+           data-technique="Bronze patiné"
+           data-year="2024"
+           data-dimensions="H 48 cm"
+           data-description="Bronze patiné et socle en chêne. Forme organique évoquant un fragment corporel.">
+        <div class="img-wrap">
+          <div class="no-img">Sculpture</div>
+        </div>
+        <div class="meta">
+          <div class="title">Fragment (I)</div>
+          <div class="artist">Sofia Patel</div>
+          <div class="details">Bronze patiné • 2024 • H 48 cm</div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="artwork-card"
+           data-artist="Arturo Vega Morales"
+           data-technique="Huile sur toile"
+           data-year="2026"
+           data-dimensions="180 × 140 cm"
+           data-description="Huile sur toile. Dernière pièce de la série Corps & Lumière, exposée actuellement.">
+        <div class="img-wrap">
+          <div class="no-img">Peinture</div>
+        </div>
+        <div class="meta">
+          <div class="title">Corps et Lumière VII</div>
+          <div class="artist">Arturo Vega Morales</div>
+          <div class="details">Huile sur toile • 2026 • 180 × 140 cm</div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="artwork-card"
+           data-artist="Elena Voss"
+           data-technique="Acrylique"
+           data-year="2022"
+           data-dimensions="110 × 90 cm"
+           data-description="Acrylique sur toile brute. Superposition de voiles translucides et traces gestuelles.">
+        <div class="img-wrap">
+          <div class="no-img">Peinture</div>
+        </div>
+        <div class="meta">
+          <div class="title">Voile n°12</div>
+          <div class="artist">Elena Voss</div>
+          <div class="details">Acrylique • 2022 • 110 × 90 cm</div>
+        </div>
+      </div>
+
+      <!-- 10 -->
+      <div class="artwork-card"
+           data-artist="Thomas Rivière"
+           data-technique="Encre et graphite"
+           data-year="2025"
+           data-dimensions="65 × 50 cm"
+           data-description="Encre et graphite sur papier. Étude pour la série Structures silencieuses.">
+        <div class="img-wrap">
+          <div class="no-img">Dessin</div>
+        </div>
+        <div class="meta">
+          <div class="title">Étude de silence</div>
+          <div class="artist">Thomas Rivière</div>
+          <div class="details">Encre &amp; graphite • 2025 • 65 × 50 cm</div>
+        </div>
+      </div>
+
+      <!-- 11 -->
+      <div class="artwork-card"
+           data-artist="Claire Moreau"
+           data-technique="Photographie"
+           data-year="2024"
+           data-dimensions="100 × 70 cm"
+           data-description="Tirage pigmentaire sur papier coton. Vue de l’atelier de la galerie au crépuscule.">
+        <div class="img-wrap">
+          <div class="no-img">Photographie</div>
+        </div>
+        <div class="meta">
+          <div class="title">Rue de Castiglione, 19h42</div>
+          <div class="artist">Claire Moreau</div>
+          <div class="details">Photographie • 2024 • 100 × 70 cm</div>
+        </div>
+      </div>
+
+      <!-- 12 -->
+      <div class="artwork-card"
+           data-artist="Marc Legrand"
+           data-technique="Huile sur toile"
+           data-year="2025"
+           data-dimensions="140 × 110 cm"
+           data-description="Huile sur toile. Intérieur vide, chaise, lumière provenant d’une fenêtre hors champ.">
+        <div class="img-wrap">
+          <div class="no-img">Peinture</div>
+        </div>
+        <div class="meta">
+          <div class="title">La Chaise vide</div>
+          <div class="artist">Marc Legrand</div>
+          <div class="details">Huile sur toile • 2025 • 140 × 110 cm</div>
+        </div>
+      </div>
+
+    </div>
+
+    <p style="text-align:center;margin-top:48px;font-size:11px;color:#888;letter-spacing:1px;">
+      12 œuvres • La sélection évolue régulièrement
+    </p>
+
+  </div>
+</section>
+
+<!-- Lightbox (injecté par JS) -->
+<div id="lightbox"></div>
+
+<footer>
+  © 2026 Galerie La Tour d'Auvergne · <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a> · Design : Studio Hauss, Paris
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
